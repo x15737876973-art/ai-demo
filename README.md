@@ -4,7 +4,7 @@ AI 应用开发练习项目 · Spring Boot + 通义千问
 
 ## 技术栈
 
-- Java 17
+- Java 17[](url)
 - Spring Boot 3.2.5
 - 通义千问 API（OpenAI 兼容协议）
 - Maven
