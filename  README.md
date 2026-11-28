@@ -63,4 +63,4 @@ src/main/java/com/xie/aidemo/
 | Maven 找不到父 POM | 使用了 Maven Wrapper，镜像无该版本 | 改用本地已安装的 Maven |
 | `401 Unauthorized` | 没带 `Authorization` 请求头 | 使用 `HttpHeaders.setBearerAuth()` |
 | `UnknownHostException` | 域名拼写错误 | 核对正确的 API 域名 |
-| `MalformedInputException` | 文件编码是 UTF-16，代码按 UTF-8 读 | 用 `Out-File -Encoding utf8` 重新生成 |
+| `MalformedInputException` | 文件编码是 UTF-16，代码按 UTF-8 读 | 用 `Out-File -Encoding utf8` 重新生成 |12
